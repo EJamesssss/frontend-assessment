@@ -1,7 +1,7 @@
 import './App.css'
 
 function App() {
-  return <>{/* Add your page components here */}</>
+  return <>Hello test</>
 }
 
 export default App
